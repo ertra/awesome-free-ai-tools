@@ -207,6 +207,8 @@ Three all-round leaders, plus two specialists worth a second tab.
 
 ---
 
+- **[Seb AI](https://sebaioffical.lovable.app)** — Free AI chat assistant by Seb AI Inc, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, SebImage image generation, API with tool calling and reasoning supported, Seb AI Studio at https://sebaioffical.lovable.app/webstudio. All models trained by Seb AI Inc. | Free: free models S1 Mini/S1/S1 Pro/S2/Coder/S3, no sign-up needed | Best for: free AI chat, image generation and API use | Catch: premium S4/S4.1 models are paid.
+
 ## AI browsers & browser agents
 
 Browsers with AI built into the chrome itself — a genuinely new 2026 category.
